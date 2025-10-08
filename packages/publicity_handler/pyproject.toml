@@ -1,0 +1,19 @@
+[project]
+name = "publicity-handler"
+version = "1.0.0"
+description = "publicity handler to publish something important to specific chats."
+authors = [
+    { name = "SIYI", email = "2540488682@qq.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "lark-oapi>=1.4.22",
+    "python-dotenv>=1.1.1",
+]
+
+[project.scripts]
+publicity-handler = "publicity_handler:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
