@@ -13,6 +13,13 @@ this repository includes several feishu bots for better management, which like `
 ## HOW-TO-USE
 
 ### For Code Users
+
+#### Modification
+
+this repository is based on `lark-oapi`, this module is built by feishu, you can get started with [introduction](https://open.feishu.cn/document/client-docs/intro), also you can check API from [API call guide](https://open.feishu.cn/document/server-docs/api-call-guide/calling-process/overview).
+
+#### Installation
+
 ```bash
 git clone https://github.com/AwakeLion-Robot-Lab/awakelion-feishu-bots.git
 cd awakelion-feishu-bots
@@ -37,7 +44,7 @@ uv sync
 >    ```
 
 after modifying, you can just run by command:
-```
+```bash
 uv run <package-you-want-to-modify>
 ```
 or you can run via `pycharm` if you install pycharm IDE.
